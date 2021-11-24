@@ -6,8 +6,8 @@
 + [Ansible Files](./Internal_Documentation/Software_Group/ansible-managed-files-for-software-group.md)
 + [Ansible Files](ansible-managed-files-for-software-group)
 + [Lmod](Lmod)
-+ [[mathematica-upgrade]]
-+ [[software-licenses]]
++ [mathematica-upgrade](mathematica-upgrade)
++ [software-licenses](software-licenses)
 </details>
 
 
