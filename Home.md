@@ -7,4 +7,7 @@ This is the home page for the Advanced Research Computing Unit of ITS. It is use
 document for Unit IT support.  Please use the menu on the left to navigate to respect source of information.
 
 
-Software
+[Software][software]
+
+
+[software]: https://github.com/raeker/ARC-Wiki-Test/wiki/Internal_Documentation/Software-Group.md
