@@ -5,8 +5,8 @@
 <details>
 <summary>[[Software-Group]]</summary>
 
-   + [[Lmod]]
-   + [[software-licenses]]
++ [[Lmod]]
++ [[software-licenses]]
 </details>
 
 
