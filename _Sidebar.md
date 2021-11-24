@@ -2,4 +2,4 @@
 
 
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/myproject/wiki/Home.md
