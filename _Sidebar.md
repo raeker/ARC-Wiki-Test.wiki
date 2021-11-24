@@ -8,7 +8,10 @@
 + [Build scripts](installed-software-build-scripts)
 + [Lmod](Lmod)
 + [mathematica-upgrade](mathematica-upgrade)
-+ [software-licenses](software-licenses)
++ Software License Management
+  + [Licenses](software-licenses)
+  + [License Server and Logging](license-and-software-syslog-server-updating)
+  + [Slurm](slurm-and-software-licenses)
 + sw acounts
    + [Creating](creating-a-software-installer-account)
    + [Adding](adding-a-new-sw-account)
