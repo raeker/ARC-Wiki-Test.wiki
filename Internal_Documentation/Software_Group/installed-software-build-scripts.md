@@ -1,4 +1,4 @@
-Advanced Research Computing Technology Services : ARC Installed software build scripts
+ARC Installed software build scripts
 ========================================================================================
 ### Great Lakes cluster
 
