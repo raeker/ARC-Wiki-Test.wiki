@@ -10,7 +10,7 @@
 + [software-licenses](software-licenses)
 + sw acounts
    + [Creating](creating-a-software-installer-account)
-   + [Adding](adding-a-new-sw-account.md)
+   + [Adding](adding-a-new-sw-account)
 </details>
 
 
