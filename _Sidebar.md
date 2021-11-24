@@ -5,7 +5,7 @@
 <details>
 <summary>[[Software-Group]]</summary>
 <br>
--[[Lmod]]
+* [[Lmod]]
 </details>
 
 
