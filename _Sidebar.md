@@ -8,7 +8,7 @@
 + [Lmod](Lmod)
 + [mathematica-upgrade](mathematica-upgrade)
 + [software-licenses](software-licenses)
-+ [sw acounts]
++ sw acounts
    + [Creating](creating-a-software-installer-account)
 </details>
 
