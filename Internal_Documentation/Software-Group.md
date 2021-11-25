@@ -15,8 +15,8 @@ when we move to the next Wiki (this is our fourth: MoinMoin, GitHub,
 BitBucket, Confluence) that may not be available, so every entry should
 have a link on this page with some indication what the page is about.
 
-[Information about Lmod](Software_Group/Lmod.md)
+[Information about Lmod](Software_Group/Lmod)
 
-[software installation and build scripts](Software_group/installed-software-build-scripts.md)
+[software installation and build scripts](Software_group/installed-software-build-scripts)
 
 [software licenses](Software_Group/software-license.md)
