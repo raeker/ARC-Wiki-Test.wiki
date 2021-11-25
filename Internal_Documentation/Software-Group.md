@@ -19,4 +19,4 @@ have a link on this page with some indication what the page is about.
 
 [software installation and build scripts](installed-software-build-scripts)
 
-[software licenses](software-license)
+[software licenses](software-licenses)
