@@ -17,6 +17,6 @@ have a link on this page with some indication what the page is about.
 
 [Information about Lmod](Lmod)
 
-[software installation and build scripts](Software_group/installed-software-build-scripts)
+[software installation and build scripts](installed-software-build-scripts)
 
-[software licenses](Software_Group/software-license.md)
+[software licenses](software-license)
