@@ -7,6 +7,7 @@
 + [Lmod](Lmod)
 + [mathematica-upgrade](mathematica-upgrade)
 + <details> <summary> Software License Management</summary>
+
   + [Licenses](software-licenses)
   + [License Server and Logging](license-and-software-syslog-server-updating)
   + [Slurm](slurm-and-software-licenses) <details>
