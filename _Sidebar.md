@@ -11,6 +11,7 @@
   + [Licenses](software-licenses)
   + [License Server and Logging](license-and-software-syslog-server-updating)
   + [Slurm](slurm-and-software-licenses) </details>
+
 + <details> <summary> sw acounts </summary>
 
    + [Creating](creating-a-software-installer-account)
