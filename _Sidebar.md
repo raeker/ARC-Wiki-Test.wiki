@@ -31,7 +31,7 @@
   </details>
 + <details><summary>[[Support-Workflow]]</summary>
 
-   + <details><summary>[[Ticket-Proceedures]]</summary>
+   + <details><summary>[[Ticket-Procedures]]</summary>
 
    + [Desktops Views in TeamDynamix](creating-tesktops-in-teamdynamix)
      </details>
