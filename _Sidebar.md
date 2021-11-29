@@ -33,7 +33,7 @@
 
    + <details><summary>[[Ticket-Procedures]]</summary>
 
-     + [Desktop Views in TDx](creating-tesktops-in-teamdynamix)
+     + [Desktop Views in TDx](creating-desktops-in-teamdynamix)
      </details>
   </details>
 
