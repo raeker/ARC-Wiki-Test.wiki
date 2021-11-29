@@ -20,7 +20,7 @@
 </details>
 </details>
 
-<details><summary>[[Support-Desk-Manuel]]</summary>
+<details><summary>[[Support-Desk-Manual]]</summary>
 
 + [Welcome to ARC](welcome-to-arc)
 + [Onbaording](onboardingc)
