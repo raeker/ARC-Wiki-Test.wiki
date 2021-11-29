@@ -2,7 +2,7 @@
 =============================
 
 -   ### [Welcome to ARC-TS Support](welcome-to-arc)
-    -   #### [Onboarding](Onboarding.html)
+    -   #### [Onboarding](onboarding)
     -   #### [Staff and Teams](Staff-and-Teams)
     -   #### [DNS names and Definitions](DNS-names-and-Definitions)
     -   #### [General information](General-Information)

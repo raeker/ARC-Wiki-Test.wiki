@@ -1,5 +1,5 @@
-1.  [Advanced Research Computing Technology Services](index.html)
-2.  [Home](Home_12910629.html)
+Advanced Research Computing 
+============================
 
 Software Group
 ===============
