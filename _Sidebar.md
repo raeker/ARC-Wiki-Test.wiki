@@ -22,7 +22,7 @@
 
 <details><summary>[[Support-Desk-Manual]]</summary>
 
-+ <details><summary>[[Welcome to ARC]]</summary>
++ <details><summary>[[Welcome]]</summary>
 
    + [Onboarding](onboarding)
    + [Staff and Teams](staff-and-teams)
