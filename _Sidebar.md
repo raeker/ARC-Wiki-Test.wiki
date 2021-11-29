@@ -18,12 +18,13 @@
    </details>
 
 </details>
-</details
+</details>
 
 <details><summary>[[Support-Desk-Manuel]]</summary>
 
 + [Welcome to ARC](welcome-to-arc)
 + [Onbaording](onboardingc)
+</details>
 
 
 
