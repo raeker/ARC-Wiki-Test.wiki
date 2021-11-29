@@ -33,9 +33,10 @@
 
    + <details><summary>[[Ticket-Procedures]]</summary>
 
-     + [Desktops Views in TeamDynamix](creating-tesktops-in-teamdynamix)
+     + [Desktop Views in TDx](creating-tesktops-in-teamdynamix)
      </details>
   </details>
 
-</details> [comment]: # (This ends the Support Desktop Menual)
+</details> 
+[comment]: # (This ends the Support Desktop Menual)
 
