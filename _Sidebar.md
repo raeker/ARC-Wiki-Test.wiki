@@ -24,11 +24,11 @@
 
 + <details><summary>[Welcome to ARC](welcome-to-arc)</summary>
 
-   + [Onboarding](onboardingc)
+   + [Onboarding](onboarding)
    + [Staff and Teams](staff-and-teams)
    + [DNS names and Definitions](dns-names-and-definitions)
    + [General Information](general-information)
-</details>
+  </details>
 
 </details>
 
