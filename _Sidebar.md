@@ -23,8 +23,9 @@
 <details><summary>[[Support-Desk-Manual]]</summary>
 
 + [Welcome to ARC](welcome-to-arc)
-+ [Onbaording](onboardingc)
++ [Onboarding](onboardingc)
 + [Staff and Teams](staff-and-teams)
++ [DNS names and Definitions](dns-names-and-definitions)
 </details>
 
 
