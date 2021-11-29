@@ -22,10 +22,14 @@
 
 <details><summary>[[Support-Desk-Manual]]</summary>
 
-+ [Welcome to ARC](welcome-to-arc)
-+ [Onboarding](onboardingc)
-+ [Staff and Teams](staff-and-teams)
-+ [DNS names and Definitions](dns-names-and-definitions)
++ <details><summary>[Welcome to ARC](welcome-to-arc)a</summary>
+
+   + [Onboarding](onboardingc)
+   + [Staff and Teams](staff-and-teams)
+   + [DNS names and Definitions](dns-names-and-definitions)
+   + [General Information](general-information)
+</details>
+
 </details>
 
 

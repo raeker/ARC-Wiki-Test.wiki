@@ -7,7 +7,6 @@
     -   #### [DNS names and Definitions](DNS-names-and-Definitions)
     -   #### [General information](General-Information)
         -   [Slack and VPN](Slack-and-VPN)
-        -   [Miscellaneous Office Information](Miscellaneous-Office-Information)
 
 -   ### [Support Workflow](Support-Workflow)
     -   #### [Ticket Procedures](Ticket-Procedures)
