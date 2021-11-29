@@ -15,7 +15,6 @@
 
     + [Creating](creating-a-software-installer-account)
     + [Adding](adding-a-new-sw-account)
-    + [Staff and Teams](staff-and-teams)
    </details>
 
 </details>
@@ -25,6 +24,7 @@
 
 + [Welcome to ARC](welcome-to-arc)
 + [Onbaording](onboardingc)
++ [Staff and Teams](staff-and-teams)
 </details>
 
 
