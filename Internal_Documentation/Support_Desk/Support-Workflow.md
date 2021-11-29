@@ -1,0 +1,34 @@
+Advanced Research Computing : Support Workflow
+===================================================================================
+This will be the space to parse out the process of handling tickets from Footprints and Service Now (these will come from new user accounts for LH, Armis2, and Cavium)
+
+
+[Ticket Procedures](Ticket-Procedures)
+======================================
+
+-   [Creating Desktop views in TeamDynamix](creating-tesktops-in-teamdynamix)
+    -------------------------------------------------------------------------------------------------------------
+
+-   [Ticket assignment overview]
+    -------------------------------------------------------------------------------------------------
+
+-   [Ticket handling in TeamDynamix]
+    ---------------------------------------------------------------------------------------------------------
+
+-   [UMRCP Ticket Workflow](UMRCP-Ticket-Workflow)
+    ------------------------------------------------------
+
+    -   [Creating Non-Sensitive Turbo volumes](Creating-Non-Sensitive-Turbo-volumes)
+
+    -   [Creating Sensitive Turbo volumes](Creating-Sensitive-Turbo-volumes)
+
+    -   [Creating UMRCP HPC accounts](Creating-UMRCP-HPC-accounts)
+
+[Slurm Commands](Slurm-Commands)
+===============================================
+
+[Commands for Groups](Commands-for-groups)
+=========================================================
+
+[Other Support Responsibilities](Other-Support-Responsibilities)
+===============================================================================

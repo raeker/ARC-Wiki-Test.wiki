@@ -29,9 +29,12 @@
    + [DNS names and Definitions](dns-names-and-definitions)
    + [General Information](general-information)
   </details>
++ <details><summary>[[Support-Workflow]]</summary>
+   + <details><summary>[[Ticket-Proceedures]]</summary>
 
-</details>
+   + [Desktops Views in TeamDynamix](creating-tesktops-in-teamdynamix)
+     </details>
+  </details>
 
-
-
+</details> [comment]: # (This ends the Support Desktop Menual)
 
