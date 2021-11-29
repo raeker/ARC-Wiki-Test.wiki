@@ -1,6 +1,6 @@
 Advanced Research Computing Technology Services : Ticket Procedures 
 ====================================================================================
--   [Creating Desktops in TeamDynamix](Creating-Desktops-in-TeamDynamix)
+-   [Creating Desktops in TeamDynamix](reating-desktops-in-teamdynamix)
     -----------------------------------------------------------------------------------
 
 -   [Ticket Assignment overview](Ticket-assignment-overview)

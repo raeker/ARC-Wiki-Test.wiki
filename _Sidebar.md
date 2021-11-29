@@ -30,11 +30,14 @@
    + [General Information](general-information)
   </details>
 + <details><summary>[[Support-Workflow]]</summary>
-   + <details><summary>[[Ticket-Proceedures]]</summary>
 
-   + [Desktops Views in TeamDynamix](creating-tesktops-in-teamdynamix)
+   + <details><summary>[[Ticket-Procedures]]</summary>
+
+     + [Desktop Views in TDx](creating-tesktops-in-teamdynamix)
      </details>
   </details>
 
-</details> [comment]: # (This ends the Support Desktop Menual)
+[comment]: # (This ends the Support Desktop Menual)
+
+</details> 
 
