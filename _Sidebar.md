@@ -37,6 +37,7 @@
      </details>
   </details>
 
-</details> 
 [comment]: # (This ends the Support Desktop Menual)
+
+</details> 
 
