@@ -33,7 +33,7 @@
 
    + <details><summary>[[Ticket-Procedures]]</summary>
 
-   + [Desktops Views in TeamDynamix](creating-tesktops-in-teamdynamix)
+     + [Desktops Views in TeamDynamix](creating-tesktops-in-teamdynamix)
      </details>
   </details>
 
