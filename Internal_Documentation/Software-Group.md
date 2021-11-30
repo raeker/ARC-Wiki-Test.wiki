@@ -1,8 +1,6 @@
 Advanced Research Computing 
 ============================
 
-Software Group
-===============
 
 The software group comprises Todd Raeker \<raeker\@umich.edu\>, Shelly
 Johnson \<jshelly\@umich.edu\>, and Bennet Fauber
