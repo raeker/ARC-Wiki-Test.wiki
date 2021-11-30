@@ -1,7 +1,7 @@
  Advanced Research Computing
 =============================
 
--   ### [Welcome to ARC-TS Support](Welcome)
+-   ### [Welcome to ARC Support](Welcome)
     -   #### [Onboarding](onboarding)
     -   #### [Staff and Teams](Staff-and-Teams)
     -   #### [DNS names and Definitions](DNS-names-and-Definitions)
