@@ -1,10 +1,10 @@
-Advanced Research Computing Technology Services : UMRCP Ticket Workflow 
+Advanced Research Computing Technology Services : UMRCP Ticket Workflow
 ========================================================================================
 UMRCP requests will come in on a single ticket which we call *ticket
 zero*. The following is an overview of all the steps for the maximum
 amount of resources that a PI can request.
 
-\
+
 
 -   The total award for an HPC account can be 80,000 core hours. This
     can be split in any ration between Great Lakes and Armis2.
@@ -22,14 +22,14 @@ amount of resources that a PI can request.
 
 Here is the workflow for a UMRCP request: 
 
-\
 
-[![](attachments/194150749/196215531.png){.confluence-embedded-image
+
+[![](attachments/196215531.png){.confluence-embedded-image
 .confluence-content-image-border}]{.confluence-embedded-file-wrapper}
 
-\
 
-\
+
+
 
 -   PIs will submit a request for UMRCP resources and can request up to
     5 options using web portal.  This will create a master ticket for
@@ -41,9 +41,7 @@ Here is the workflow for a UMRCP request: 
     -   Turbo sensitive volume
     -   Data Den volume
 
-```{=html}
-<!-- -->
-```
+
 -   The process of creating ticket zero will also create up to four
     MCommunity groups: 
     -   One *\<arcts\>-\<pi\_uniqname\>-\<admins\>* admin group
@@ -55,9 +53,7 @@ Here is the workflow for a UMRCP request: 
                 and/or sensitive)
             -   *\<school\>-\<volume\_name\>-\<dataden\>*
 
-```{=html}
-<!-- -->
-```
+
 -   The first step will be to confirm eligibility for new requests. 
      **Do not worry about this step at this time.  Brock is working to
     resolve questionable requests. ** Start with requests that are by
@@ -65,9 +61,8 @@ Here is the workflow for a UMRCP request: 
     on questionable tickets to *\<Scheduled\>* in TDx, to signify a need
     to review. 
 
-\
 
-### ***Systems Team Responsibilities*** 
+### ***Systems Team Responsibilities***
 
 -   Ticket zero may have one or more requests for HPC resources. The
     ticket will automatically create a ticket task for each HPC
@@ -86,15 +81,15 @@ Here is the workflow for a UMRCP request: 
         sure to update the sections shown in bold:
         -   <https://docs.google.com/document/d/1P86ESuC4brBtcD7HQQAm75hJ3mmdWD0YU389bLifrtw/edit>
 
-\
+
 
 Detailed instructions on creating HPC accounts can be found here:
 
 -   #### [Creating UMRCP HPC accounts](Creating-UMRCP-HPC-accounts_194151073.html) {#UMRCPTicketWorkflow-CreatingUMRCPHPCaccountsCreating-UMRCP-HPC-accounts_194151073.html}
 
-\
 
-### ***Storage Team Responsibilities*** {#UMRCPTicketWorkflow-StorageTeamResponsibilities}
+
+### ***Storage Team Responsibilities***
 
 The Storage team and it\'s friends are responsible for multiple steps in
 the workflow:
@@ -123,18 +118,18 @@ from step to step, they should be recorded on that spreadsheet.
 Each has their own requirements and are documented in the following
 pages:
 
-\
+
 
 -   [UMRCP New Storage User](UMRCP-New-Storage-User_196216135.html)
 -   [UMRCP Existing Storage
     User](UMRCP-Existing-Storage-User_196216137.html)
 
-\
+
 
 Detailed instructions for provisioning Turbo volumes please visit these
 pages:
 
-\
+
 
 -   #### [Creating Non-Sensitive Turbo volumes](Creating-Non-Sensitive-Turbo-volumes_194151075.html) {#UMRCPTicketWorkflow-CreatingNon-SensitiveTurbovolumesCreating-Non-Sensitive-Turbo-volumes_194151075.html}
 
