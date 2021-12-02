@@ -24,8 +24,7 @@ Here is the workflow for a UMRCP request: 
 
 
 
-[![](attachments/196215531.png){.confluence-embedded-image
-.confluence-content-image-border}]{.confluence-embedded-file-wrapper}
+[![](attachments/196215531.png)
 
 
 
@@ -85,7 +84,7 @@ Here is the workflow for a UMRCP request: 
 
 Detailed instructions on creating HPC accounts can be found here:
 
--   #### [Creating UMRCP HPC accounts](Creating-UMRCP-HPC-accounts_194151073.html) {#UMRCPTicketWorkflow-CreatingUMRCPHPCaccountsCreating-UMRCP-HPC-accounts_194151073.html}
+-   #### [Creating UMRCP HPC accounts](creating-umrcp-hpc-accounts)
 
 
 
