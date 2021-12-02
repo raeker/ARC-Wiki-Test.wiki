@@ -2,7 +2,7 @@
 <details> <summary>[[Software-Group]]</summary>
 
 + [Ansible Files](./Internal_Documentation/Software_Group/ansible-managed-files-for-software-group.md)
-+ [Ansible Files](ansible-managed-files-for-software-group.md)
++ [Ansible Files](ansible-managed-files-for-software-group)
 + [Build scripts](installed-software-build-scripts)
 + [Lmod](Lmod)
 + [mathematica-upgrade](mathematica-upgrade)
