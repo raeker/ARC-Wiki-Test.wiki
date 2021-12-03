@@ -6,7 +6,7 @@ This will be the space to parse out the process of handling tickets from Footpri
 [Ticket Procedures](Ticket-Procedures)
 ======================================
 
--   [Creating Desktop views in TeamDynamix](creating-tesktops-in-teamdynamix)
+-   [Creating Desktop views in TeamDynamix](creating-desktops-in-teamdynamix)
     -------------------------------------------------------------------------------------------------------------
 
 -   [Ticket assignment overview]
