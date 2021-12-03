@@ -32,3 +32,7 @@ This will be the space to parse out the process of handling tickets from Footpri
 
 [Other Support Responsibilities](Other-Support-Responsibilities)
 ===============================================================================
+
+<br>
+
+#### [Back to UMRCP Support Desk Manual](Support-Desk-Manual)
