@@ -9,16 +9,16 @@ Advanced Research Computing Technology Services : Ticket Procedures
 -   [Ticket handling in TeamDynamix](Ticket-handling-in-TeamDynamix)
     -------------------------------------------------------------------------------
 
--   [UMRCP ticket workflow](UMRCP-Ticket-Workflow)
+-   [UMRCP ticket workflow](umrcp-ticket-workflow)
     -------------------------------------------------------------
 
     -   [Creating Non-Sensitive Turbo volumes](Creating-Non-Sensitive-Turbo-volumes)
 
     -   [Creating Sensitive Turbo volumes](Creating-Sensitive-Turbo-volumes)
 
-    -   [Creating UMRCP HPC accounts](Creating-UMRCP-HPC-accounts)
+    -   [Creating UMRCP HPC accounts](creating-umrcp-hpc-accounts)
 
-    -   [UMRCP Existing Storage User](UMRCP-Existing-Storage-User)
+    -   [UMRCP Existing Storage User](umrcp-existing-storage-User)
 
-    -   [UMRCP New Storage User](UMRCP-New-Storage-User)
+    -   [UMRCP New Storage User](umrcp-new-storage-user)
 
