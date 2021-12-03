@@ -202,6 +202,7 @@
 </tbody>
 </table>
 
-\
+<br>
+
 #### [Back to Ticket Procedures](Ticket-Procedures)
 
