@@ -22,6 +22,8 @@ reports do not automatically update themselves. You will need to refresh
 the desktop or report you want to view manually. You can do so by
 clicking either of these:
 
+![](attachments/171410623.png)
+![](attachments/171410624.png)
 
 The \'Refresh\' button will reload the entire desktop and all reports
 within. The other icon will only refresh the specific report from which
@@ -131,6 +133,8 @@ by a support person. Changing the status is a good habit to get into. 
 
 8c) Make sure you **uncheck this box**
 
+![](attachments/171410625.png)
+
 **This box is checked by default and must be unchecked. If the box does
 not get unchecked then the user will not be able to see your
 response. **
@@ -163,7 +167,7 @@ private\' box is unchecked before you hit \'Save\'.***
 8g) If you are closing out a ticket when you respond, just select
 \'Closed\' when you update the ticket. 
 
-\
+
 
 ### Tasks on tickets
 
@@ -172,6 +176,7 @@ right hand corner in a \'WorkFlow\' box. The number of these tasks will
 vary depending on the type of ticket it is. For a User Login request
 there could be up to 4 tasks, one for each cluster as shown here:
 
+![](attachments/171410626.png)
 
 Each task is separate of each other. In order to to close the task
 choose \'Update\' on one of the tasks and do the following:
@@ -232,6 +237,8 @@ will get an email notification about it. 
 1\) If you do not already have it open, open the ITS Tickets tab. You
 can do this via the box of boxes:
 
+![](attachments/171410627.png)
+
 2\) On the top of the ITS Tickets page you will see both \'+ Request
 Form\' and \'+ New\'. 99.99% of the time the new tickets you need to
 create will be a \'Request\' so click on \'+ Request Form\'.
@@ -267,3 +274,7 @@ screen. The ticket will now be created in TDx (may take a while for it
 to actually show up in the ticketing system so be patient). If you have
 assigned someone besides yourself to be responsible for the ticket then
 alert them in their Slack channel (expect CoE). 
+
+<br>
+
+##### [Back to Support Workflow](Support-Workflow)
