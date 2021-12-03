@@ -15,12 +15,12 @@ This will be the space to parse out the process of handling tickets from Footpri
 -   [Ticket handling in TeamDynamix](ticket-handing-in-teamdynamix)
     ---------------------------------------------------------------------------------------------------------
 
--   [UMRCP Ticket Workflow](umrcp-ticket-worlfkow)
+-   [UMRCP Ticket Workflow](umrcp-ticket-workflow)
     ------------------------------------------------------
 
-    -   [Creating Non-Sensitive Turbo volumes](Creating-Non-Sensitive-Turbo-volumes)
+    -   [Creating Non-Sensitive Turbo volumes](creating-non-sensitive-turbo-volumes)
 
-    -   [Creating Sensitive Turbo volumes](Creating-Sensitive-Turbo-volumes)
+    -   [Creating Sensitive Turbo volumes](creating-sensitive-turbo-volumes)
 
     -   [Creating UMRCP HPC accounts](creating-umrcp-hpc-accounts)
 
