@@ -9,10 +9,10 @@ This will be the space to parse out the process of handling tickets from Footpri
 -   [Creating Desktop views in TeamDynamix](creating-desktops-in-teamdynamix)
     -------------------------------------------------------------------------------------------------------------
 
--   [Ticket assignment overview]
+-   [Ticket assignment overview](ticket-assignment-overview)
     -------------------------------------------------------------------------------------------------
 
--   [Ticket handling in TeamDynamix]
+-   [Ticket handling in TeamDynamix](ticket-handing-in-teamdynamix)
     ---------------------------------------------------------------------------------------------------------
 
 -   [UMRCP Ticket Workflow](umrcp-ticket-worlfkow)
