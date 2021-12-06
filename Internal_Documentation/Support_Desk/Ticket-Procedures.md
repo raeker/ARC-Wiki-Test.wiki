@@ -18,7 +18,7 @@ Advanced Research Computing Technology Services : Ticket Procedures
 
     -   [Creating UMRCP HPC accounts](creating-umrcp-hpc-accounts)
 
-    -   [UMRCP Existing Storage User](umrcp-existing-storage-User)
+    -   [UMRCP Existing Storage User](umrcp-existing-storage-user)
 
     -   [UMRCP New Storage User](umrcp-new-storage-user)
 
