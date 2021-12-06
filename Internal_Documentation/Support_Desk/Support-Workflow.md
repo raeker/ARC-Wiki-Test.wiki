@@ -30,9 +30,6 @@ This will be the space to parse out the process of handling tickets from Footpri
 [Commands for Groups](commands-for-groups)
 =========================================================
 
-[Other Support Responsibilities](Other-Support-Responsibilities)
-===============================================================================
-
 <br>
 
 #### [Back to UMRCP Support Desk Manual](Support-Desk-Manual)
