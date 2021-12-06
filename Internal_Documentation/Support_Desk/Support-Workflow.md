@@ -24,10 +24,10 @@ This will be the space to parse out the process of handling tickets from Footpri
 
     -   [Creating UMRCP HPC accounts](creating-umrcp-hpc-accounts)
 
-[Slurm Commands](Slurm-Commands)
+[Slurm Commands](slurm-commands)
 ===============================================
 
-[Commands for Groups](Commands-for-groups)
+[Commands for Groups](commands-for-groups)
 =========================================================
 
 [Other Support Responsibilities](Other-Support-Responsibilities)

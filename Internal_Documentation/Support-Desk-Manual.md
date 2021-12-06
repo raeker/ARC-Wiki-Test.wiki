@@ -20,8 +20,8 @@
             -   [UMRCP Existing Storage User](UMRCP-Existing-Storage-User)
             -   [UMRCP New Storage User](UMRCP-New-Storage-User)
 
-    -   #### [Slurm Commands](Slurm-Commands)
-    -   #### [Commands for groups](Commands-for-groups)
+    -   #### [Slurm Commands](slurm-commands)
+    -   #### [Commands for groups](commands-for-groups)
     -   #### [Other Support Responsibilities](Other-Support-Responsibilities)
         -   [Storage](Storage---User-Support)
             -   [Data Den](Data-Den---Support)
