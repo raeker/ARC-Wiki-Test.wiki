@@ -1,4 +1,4 @@
-Advanced Research Computing Technology Services : Ticket Procedures 
+Advanced Research Computing : Ticket Procedures 
 ====================================================================================
 -   [Creating Desktops in TeamDynamix](creating-desktops-in-teamdynamix)
     -----------------------------------------------------------------------------------

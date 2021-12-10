@@ -1,4 +1,4 @@
-# Advanced Research Computing Technology Services : UMRCP Existing Storage User 
+# Advanced Research Computing : UMRCP Existing Storage User 
 
 
 An existing user can request storage through the UMRCP form. There are
@@ -31,7 +31,7 @@ To address situation 1 follow the steps listed on this page:
   - If when checking an existing Turbo volume in SRS to update it to be
     covered by the UMRCP you see that it does not include replication
     please add a task on ticket zero and assign it to ITS-ARCTS-storage.
-    Title the task -<span> </span>*Please add replication to the
+    Title the task -*Please add replication to the
     \<volume name\> Turbo volume.*
 
   

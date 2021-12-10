@@ -1,5 +1,4 @@
-
-# Advanced Research Computing Technology Services : Creating UMRCP HPC accounts
+# Advanced Research Computing : Creating UMRCP HPC accounts
 
 
 A UMRCP request may contain up to two HPC requests. These will be shown

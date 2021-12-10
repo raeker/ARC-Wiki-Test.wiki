@@ -63,7 +63,7 @@ Advanced Research Computing : DNS names and Definitions
 - A login node for users to run software with licenses that restrict their usage to on campus. This node can only be accessed via a wired connection when physically on campus.
 
 
-## ARC-TS Services
+## ARC
 
 ### High Performance Computing
 

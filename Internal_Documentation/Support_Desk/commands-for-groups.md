@@ -1,4 +1,4 @@
-# Advanced Research Computing Technology Services : Commands for groups
+# Advanced Research Computing : Commands for groups
 
 ### Creating Unix Groups
 

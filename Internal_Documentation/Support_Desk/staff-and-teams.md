@@ -5,8 +5,7 @@ Advanced Research Computing : Staff and Teams
 #### ARC-TS Systems
 
 -   Matt Britt - HPC Operating Systems Programming Manager
--   Brock Palen - Director of Advanced Research Computing - Technology
-    Services
+-   Brock Palen - Director of Advanced Research Computing 
 -   Vasile Negrea - HPC Systems Administrator Senior
 -   David Rhey - HPC Systems Administrator Intermediate
 -   Rusty Dekema - HPC Systems Administrator Senior

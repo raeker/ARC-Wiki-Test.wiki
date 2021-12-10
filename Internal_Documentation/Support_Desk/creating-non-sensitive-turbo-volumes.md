@@ -1,4 +1,4 @@
-# Advanced Research Computing Technology Services : Creating Non-Sensitive Turbo volumes
+# Advanced Research Computing : Creating Non-Sensitive Turbo volumes
 
 All Turbo volumes created for the UMRCP are multi-protocol. They will
 also include both snapshots and replication. 

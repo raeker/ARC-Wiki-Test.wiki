@@ -1,4 +1,4 @@
-#  Advanced Research Computing Technology Services : Slurm Commands
+#  Advanced Research Computing : Slurm Commands
 
 ***This page is a work-in-progress. Relevant commands will be placed here and the page will be reorganized once a
 competent list is compiled.***

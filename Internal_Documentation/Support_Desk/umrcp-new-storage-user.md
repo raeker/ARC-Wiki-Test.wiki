@@ -1,4 +1,4 @@
-# Advanced Research Computing Technology Services : UMRCP New Storage User
+# Advanced Research Computing : UMRCP New Storage User
 
 UMRCP requests that come in from new users will have up to three storage
 requests:

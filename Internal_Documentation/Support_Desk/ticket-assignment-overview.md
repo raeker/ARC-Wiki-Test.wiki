@@ -2,7 +2,7 @@
 
 
 
-# Advanced Research Computing Technology Services : Ticket assignment overview
+# Advanced Research Computing: Ticket assignment overview
 
 
 

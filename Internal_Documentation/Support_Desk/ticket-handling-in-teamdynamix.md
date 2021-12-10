@@ -1,4 +1,4 @@
-Advanced Research Computing Technology Services : Ticket handling in TeamDynamix 
+Advanced Research Computing : Ticket handling in TeamDynamix 
 ================================================================================
 
 ### Handling tickets in TDx

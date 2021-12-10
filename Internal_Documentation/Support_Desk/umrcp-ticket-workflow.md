@@ -1,4 +1,4 @@
-Advanced Research Computing Technology Services : UMRCP Ticket Workflow
+Advanced Research Computing : UMRCP Ticket Workflow
 ========================================================================================
 UMRCP requests will come in on a single ticket which we call *ticket
 zero*. The following is an overview of all the steps for the maximum

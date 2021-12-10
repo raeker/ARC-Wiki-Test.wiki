@@ -1,6 +1,4 @@
-
-
-# Advanced Research Computing Technology Services : Ansible managed files for software group
+# Advanced Research Computing : Ansible managed files for software group
 
 
 

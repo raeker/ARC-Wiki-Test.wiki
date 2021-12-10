@@ -1,4 +1,4 @@
-Advanced Research Computing Technology Services
+Advanced Research Computing
 
 #### Permissions
 
