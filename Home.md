@@ -7,6 +7,7 @@ This is the home page for the Advanced Research Computing Unit of ITS. It is use
 document for Unit IT support.  Please use the menu on the left to navigate to respect source of information.
 
 
+#### [Processes and Procedures](Process-and-Produres)
 #### [Software](Software-Group)
 #### [Support Desk](Support-Desk-Manual)
 #### [Systems](Systems)
