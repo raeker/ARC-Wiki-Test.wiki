@@ -8,8 +8,8 @@ document for Unit IT support.  Please use the menu on the left to navigate to r
 
 
 #### [Software](Software-Group)
-#### [Systems](Software-Group)
 #### [Support Desk](Support-Desk-Manual)
+#### [Systems](Systems)
 
 
 [software]: https://github.com/raeker/ARC-Wiki-Test/wiki/Internal_Documentation/Software-Group.md
