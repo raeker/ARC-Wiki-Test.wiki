@@ -8,6 +8,7 @@ document for Unit IT support.  Please use the menu on the left to navigate to r
 
 
 #### [Processes and Procedures](Process-and-Procedures)
+#### [Resources and Services](Resources and Service)
 #### [Software](Software-Group)
 #### [Support Desk](Support-Desk-Manual)
 #### [Systems](Systems)
