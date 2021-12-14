@@ -1,4 +1,4 @@
-# Advanced Research Computing Technology Services : UMRCP For HPC
+# Advanced Research Computing : UMRCP For HPC
 
 # Summary
 
