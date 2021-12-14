@@ -12,4 +12,4 @@ Data Science
 
 Storage
 
-#### [Research Computing Package](Research_Computing_Package)
+#### [Research Computing Package](Research-Computing-Package)
