@@ -11,7 +11,7 @@ notice. 
 
 For more info: <https://arc.umich.edu/umrcp/>
 
-#### [UMRCP for HPC](umrc-for-hpc)
-#### [UMRCP for Storage](umrc-for-storage)
+#### [UMRCP for HPC](umrcp-for-hpc)
+#### [UMRCP for Storage](umrcp-for-storage)
 #### [List of Units](list-of-unit-attributes-for-major-schools-and-colleges-at-um)
 
