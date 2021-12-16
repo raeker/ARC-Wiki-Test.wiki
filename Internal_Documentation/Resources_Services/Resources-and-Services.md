@@ -13,5 +13,5 @@ Data Science
 Storage
 
 #### [ARC Admin VPN](ARC-Admin-VPN)
-#### [ARC AAll-Staff VPN](ARC-Allstaff-VPN)
+#### [ARC All-Staff VPN](ARC-Allstaff-VPN)
 #### [Research Computing Package](Research-Computing-Package)
