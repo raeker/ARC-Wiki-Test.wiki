@@ -32,7 +32,7 @@ At the moment, you may use the provided settings and credentials to
 attempt to set up your own VPN client, but this option may go away in
 the future to facilitate two-factor authentication.
 
-  - [Windows Installer & Instructions](AdminVPN---Windows_177963519.html)
+  - [Windows Installer & Instructions](adminvpn-windows)
   - [Mac OS Installer & Instructions](adminvpn-mac-os)
   - [Linux Installer & Instructions](adminvpn-linux)
   - [Settings & Credentials for Other Clients/OSes](adminvpn-other)
