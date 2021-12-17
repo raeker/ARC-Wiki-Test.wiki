@@ -1,4 +1,4 @@
- #Advanced Research Computing : Other Support Responsibilities 
+# Advanced Research Computing : Other Support Responsibilities 
 [Storage User Support](Storage-User-Support) 
 [Software User Support](Software-User-Support)
 [File Transfer User Support](File-Transfer-User-Support)
