@@ -10,8 +10,9 @@ document for Unit IT support.  Please use the menu on the left to navigate to r
 ### [Processes and Procedures](Process-and-Procedures)
 ### [Resources and Services](Resources-and-Services)
 ### [Software Group](Software-Group)
+### [Storage Group](Storage)
 ### [Support Desk Manual](Support-Desk-Manual)
-### [Systems](Systems)
+### [Systems Group](Systems)
 
 #### [Glossary](glossary)
 #### [Target Process Documentation](target-process-documentation)
