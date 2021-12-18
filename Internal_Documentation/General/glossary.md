@@ -52,116 +52,95 @@ file.
 **users** - individuals that has access to system resources.
 
 
-**groups** - a) a collection of users who can share access
-authorities for protected resources,
-b) a list of names that are known
-together by a single name,
-c) a set of related records that have the
-same value for a particular field in all records,
-d) a series of records
-logically joined together.
+**groups**
+- a) a collection of users who can share access authorities for protected resources,
+- b) a list of names that are known together by a single name,
+- c) a set of related records that have the same value for a particular field in all records,
+- d) a series of records logically joined together.
 
 
-[**nano**]{.underline} - a simple text editor built into the UNIX shell.
+[**nano**] - a simple text editor built into the UNIX shell.
 
 
-[**environment** **variables**]{.underline} - symbols containing
+[**environment** **variables**] - symbols containing
 information that can be used by shells or commands. Environment
 variables are available to all processes in a given process gourd; that
 are propagated by the creation of a child process.
 
-\
 
-[**arguments**]{.underline} - arguments, also known as parameters, allow
+[**arguments**] - arguments, also known as parameters, allow
 the user to either control the flow of the command they entered or to
 specify the input data for the command.
 
-\
+[**flags**] - another term for arguments.
 
-[**flags**]{.underline} - another term for arguments.
 
-\
-
-[**piping**]{.underline} - a series of commands separated by pipes. A
+[**piping**] - a series of commands separated by pipes. A
 pipe is the ' \| ' symbol and it can be placed in between commands on
 the command line to ensure all the commands are run in that order.
 
-\
 
-[**grep**]{.underline} - a command that is used to search for specified
+[**grep**] - a command that is used to search for specified
 lines containing characters that match specified patterns, and then
 write those matching lines to standard output.
 
-\
 
-[**man** **pages**]{.underline} - these are reference pages built into
+[**man** **pages**] - these are reference pages built into
 the shell. Use the man command followed by the command name you want
 information about: man \<command name\>.
 
-\
 
-[**wild cards**]{.underline} - metacharacters that are used to allow
+[**wild cards**] - metacharacters that are used to allow
 wildcard matching in file names or regular expressions. Examples of
 metacharacters are \*, \$, /, and ?.
 
-\
 
-[**escape characters**]{.underline} - a character used to prevent a
+[**escape characters**] - a character used to prevent a
 character from being interpreted literally.  For example, the escape
 (\\) preceding a character tells the shell to interpret that character
 literally so \\n means new line and not "n".
 
-\
 
-[**shell scripts**]{.underline} - files containing shell commands. Shell
+[**shell scripts**] - files containing shell commands. Shell
 scripts are executed via a command line or from within another script.
 
-\
 
-[**variables**]{.underline} - a symbol whose value is allowed to change
+[**variables**] - a symbol whose value is allowed to change
 and gets assigned to a specific value.
 
-\
 
-[**for loops**]{.underline} - a for loop operates on a list of items. It
+[**for loops**] - a for loop operates on a list of items. It
 repeats a set of commands for every item in a list.
 
-\
 
-[**operators**]{.underline} - a character that is interpreted to mean
+[**operators**] - a character that is interpreted to mean
 something other that its literal meaning.
 
-\
 
-i[**f statements**]{.underline} - a statement that evaluates one or more
+[**if statements**] - a statement that evaluates one or more
 variables or conditions and uses the result to choose amongst several
 possible paths through the code.
 
-\
 
-[**redirection**]{.underline} - the specifying of one or more of the
+[**redirection**] - the specifying of one or more of the
 devices with which the standard input, standard output, and standard
 error virtual files are to be associated with the command being run.
 
-\
 
-[**expansions**]{.underline} - these are characters used to expand
+[**expansions**] - these are characters used to expand
 filenames. Much like wildcard characters. For example, typing \$echo
 /ss\* would return all of the files and directories that begin with ss
 within the current directory.  
 
-\
 
-[**bashrc**]{.underline} - this is a script file that runs whenever bash
+[**bashrc**] - this is a script file that runs whenever bash
 is started interactively. This means that you can interact directly with
 the bash shell and enter commands.
 
-\
 
-[**cron**]{.underline} - background service that schedules tasks to
+[**cron**] - background service that schedules tasks to
 occur at certain times.
 
-\
 
 ### Active Directory
 
@@ -178,8 +157,7 @@ authentication servers may have groups with the same name but different
 purposes, but GIDs can be used to share a group identity across multiple
 systems.  You can use the [MCommunityGIDNumber
 API](https://documentation.its.umich.edu/node/334){.external-link} to
-reserve GIDs.  There are also
-instructions [here](/pages/createpage.action?spaceKey=ARCTS&title=MCommunity+GIDs+Help+Desk&linkCreation=true&fromPageId=123702283){.createlink}.
+reserve GIDs.  There are also instructions [here](/pages/createpage.action?spaceKey=ARCTS&title=MCommunity+GIDs+Help+Desk&linkCreation=true&fromPageId=123702283){.createlink}.
 
 ### Kerberos
 

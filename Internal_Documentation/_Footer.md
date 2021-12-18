@@ -1,1 +1,1 @@
-This is the custom footer
+ITS Advanced Research Computing
