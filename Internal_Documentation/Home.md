@@ -11,10 +11,10 @@ document for Unit IT support.  Please use the menu on the left to navigate to r
 ### [Resources and Services](Resources-and-Services)
 ### [Software Group](Software-Group)
 ### [Support Desk Manual](Support-Desk-Manual)
-### [Systems](Systems-)
+### [Systems](Systems)
 
-#### [Glossary](glossary-)
-#### [Target Process Documentation](target-process-documentation-)
-#### [Remote Work](remote-work-)
+#### [Glossary](glossary)
+#### [Target Process Documentation](target-process-documentation)
+#### [Remote Work](remote-work)
 #### [Incident Communication Expectations](incident-communication-expectations-)
 
