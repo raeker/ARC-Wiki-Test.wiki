@@ -6,12 +6,15 @@ community.
 Be sure to keep the ARC-TS website in sync with information here as
 needed.
 
-Compute
+### Compute
 
-Data Science
+### Data Science
 
-Storage
+### Storage
 
-#### [ARC Admin VPN](ARC-Admin-VPN)
-#### [ARC All-Staff VPN](ARC-Allstaff-VPN)
-#### [Research Computing Package](Research-Computing-Package)
+### [ARC Admin VPN](ARC-Admin-VPN)
+### [ARC All-Staff VPN](ARC-Allstaff-VPN)
+### [Research Computing Package](Research-Computing-Package)
+### [Research Computing Package](Research-Computing-Package)
+
+#### [Globus](globus)
