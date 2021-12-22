@@ -377,3 +377,5 @@
 </tr>
 </tbody>
 </table>
+
+</div>
