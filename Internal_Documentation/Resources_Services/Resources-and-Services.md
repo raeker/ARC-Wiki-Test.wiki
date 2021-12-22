@@ -15,6 +15,6 @@ needed.
 ### [ARC Admin VPN](ARC-Admin-VPN)
 ### [ARC All-Staff VPN](ARC-Allstaff-VPN)
 ### [Research Computing Package](Research-Computing-Package)
-### [Research Computing Package](Research-Computing-Package)
+
 
 #### [Globus](globus)
