@@ -17,5 +17,5 @@ document for Unit IT support.  Please use the menu on the left to navigate to r
 #### [Glossary](glossary)
 #### [Target Process Documentation](target-process-documentation)
 #### [Remote Work](remote-work)
-#### [Incident Communication Expectations](incident-communication-expectations-)
+#### [Incident Communication Expectations](incident-communication-expectations)
 
