@@ -167,8 +167,8 @@
 <td>Law School</td>
 <td><br />
 </td>
-<td><br />
-</td>
+<td>kkaiser@umich.edu, <span style="color: rgb(34,34,34);">Ryan Hoffer &lt;rhoffer@<a href="http://umich.edu" class="external-link">umich.edu</a>&gt;</span><span style="color: rgb(34,34,34);">,</span><br />
+<span style="color: rgb(34,34,34);">Jason Jude &lt;jjude@<a href="http://umich.edu" class="external-link">umich.edu</a>&gt;</span></td>
 <td>1055</td>
 <td>law</td>
 <td><br />
@@ -329,10 +329,9 @@
 <td>UM Flint</td>
 <td><br />
 </td>
-<td><br />
-</td>
+<td><a href="mailto:flint.its.support@umich.edu" class="external-link">flint.its.support@umich.edu</a> </td>
 <td>5437</td>
-<td>flint</td>
+<td>flnt</td>
 <td><br />
 </td>
 <td><br />
@@ -378,4 +377,3 @@
 </tr>
 </tbody>
 </table>
-
